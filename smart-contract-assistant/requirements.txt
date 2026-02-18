@@ -1,0 +1,15 @@
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-core>=0.3.17
+langchain-text-splitters==0.3.2
+langchain-google-genai>=2.1.5
+pydantic>=2.0
+faiss-cpu
+pymupdf
+python-docx
+docx2txt
+gradio
+fastapi
+uvicorn
+python-dotenv
+numpy
